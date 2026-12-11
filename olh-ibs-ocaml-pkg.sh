@@ -292,7 +292,7 @@ case "${upstream}" in
 	record_builder) pkg='ocaml-record_builder' ;;
 	regex_parser_intf) pkg='ocaml-regex_parser_intf' ;;
 	result) pkg='ocaml-result' ;;
-	rocq) pkg='ocaml-coq' ;;
+	rocq) pkg='ocaml-rocq' ;;
 	rresult) pkg='ocaml-rresult' ;;
 	sedlex) pkg='ocaml-sedlex' ;;
 	sexp_pretty) pkg='ocaml-sexp_pretty' ;;
